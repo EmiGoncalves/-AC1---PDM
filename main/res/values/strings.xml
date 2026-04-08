@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">AC1</string>
+    <string-array name="opcoes_spinner">
+        <item>Ação</item>
+        <item>Drama</item>
+        <item>Comédia</item>
+        <item>Ficção</item>
+        <item>Outros</item>
+    </string-array>
+
+</resources>
